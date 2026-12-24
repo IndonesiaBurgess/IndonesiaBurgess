@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy, I'm IndonesiaBurgess 🌊
 
-<!--
-**IndonesiaBurgess/IndonesiaBurgess** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning, building, repeating. Machine learning engineer.
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a machine learning engineer. Less talk, more commits. Based in Toulouse France.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Any fun fact?**
+I have rewritten this README more than once.
+
+**What do you do outside of code?**
+Into origami and hiking. Will happily debate editor themes.
+
+**What do you work with?**
+C++ & Python, Java & Kotlin, Elixir, PHP, C.
+
+_Have a good one!_
